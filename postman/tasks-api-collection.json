@@ -1,6 +1,6 @@
 {
   "info": {
-    "name": "Tasks API - Full Requests",
+    "name": "Consultas - API Tasks",
     "schema": "https://schema.getpostman.com/json/collection/v2.1.0/collection.json"
   },
   "variable": [
@@ -22,7 +22,7 @@
         ],
         "body": {
           "mode": "raw",
-          "raw": "{\n  \"title\": \"Learn Docker\",\n  \"description\": \"Connect MySQL locally\",\n  \"tags\": [\"devops\", \"backend\"]\n}"
+          "raw": "{\n  \"title\": \"Lavar el carro\",\n  \"description\": \"Tarea de limpieza del vehículo\",\n  \"tags\": [\"home\", \"bored\"]\n}"
         },
         "url": {
           "raw": "{{baseUrl}}/tasks",
@@ -53,7 +53,8 @@
           "query": [
             {
               "key": "status",
-              "value": "todo"
+              "value": "todo", 
+              "description": "Filter tasks by their status (todo, doing, done)" 
             }
           ]
         }
